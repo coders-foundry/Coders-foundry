@@ -1,0 +1,91 @@
+# Hi, I'm Austin Burke 👋
+
+**Senior Full Stack & AI Engineer** · Spokane, WA
+
+I build full stack web applications and production AI systems end to end: React and Next.js frontends, Python (FastAPI, Django) and Node.js backends, and LLM-powered features such as RAG pipelines and agentic workflows, shipped on AWS and Azure with Docker and CI/CD. 7+ years across enterprise software, machine learning and healthcare technology.
+
+## What I work on
+
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, responsive UI
+- **Backend & APIs:** Python (FastAPI, Django, Flask), Node.js (Express), REST, microservices, authentication and authorization
+- **Generative AI & LLMs:** LLM integration into web apps, RAG, prompt engineering, tool calling, AI agents (LangChain / LangGraph)
+- **ML & Deep Learning:** PyTorch, TensorFlow, scikit-learn, Hugging Face, NLP
+- **Databases:** PostgreSQL, MongoDB, MySQL, Redis, vector databases
+- **Cloud & DevOps:** Docker, Kubernetes, GitHub Actions, MLflow, AWS, Azure, GCP
+
+## Tech stack
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+
+---
+
+## Featured projects
+
+### 🏥 Clinical Document Intelligence System
+AI workflows that automate clinical document processing, extract key information and generate context-aware answers, reducing manual review effort.
+
+- OCR, embeddings, vector search and RAG turn unstructured documents into searchable insights
+- Designed with answer reliability and data privacy in mind
+- **Stack:** Python · OCR · Embeddings · Vector Database · RAG
+
+🔗 [Repository](https://github.com/corecoder-collab/your-repo) <!-- TODO: add the real repo link -->
+
+### 📈 FinSight AI: Intelligent Financial Prediction System
+A PyTorch application that analyzes financial data, identifies patterns and generates predictive insights.
+
+- Data preprocessing, feature engineering and model evaluation to improve prediction accuracy
+- **Stack:** Python · PyTorch · Feature Engineering
+
+🔗 [Repository](https://github.com/corecoder-collab/your-repo) <!-- TODO: add the real repo link -->
+
+### 💹 KnowYourData (FinTech)
+A finance application for data processing, with dashboards and reporting that make financial information easier to track and analyze.
+
+- Secure data handling and REST API integrations
+- **Stack:** <!-- TODO: list the stack you actually used -->
+
+🔗 [Repository](https://github.com/corecoder-collab/your-repo) <!-- TODO: add the real repo link -->
+
+### 🏢 Maventra (ERP Management System)
+An ERP system that centralizes business operations and supports workflows across business functions.
+
+- Consistent data flow between application modules for better cross-functional coordination
+- **Stack:** <!-- TODO: list the stack you actually used -->
+
+🔗 [Repository](https://github.com/corecoder-collab/your-repo) <!-- TODO: add the real repo link -->
+
+---
+
+## Experience
+
+| Role | Company | Period |
+|------|---------|--------|
+| Senior Machine Learning Engineer | Improving | 05/2024 – Present |
+| Machine Learning Engineer | Qualtrics | 12/2021 – 04/2024 |
+| Associate Software Engineer | athenahealth | 09/2019 – 11/2021 |
+
+---
+
+## Get in touch
+
+I'm happy to talk about full stack development, AI-powered web apps and production ML.
+
+📧 austinburke692@gmail.com
